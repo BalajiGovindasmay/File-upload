@@ -1,0 +1,109 @@
+/* Container */
+.container {
+  width: 60%;
+  margin: auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Headings */
+.title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  margin-top: 30px;
+  text-decoration: underline;
+}
+
+/* Upload Box */
+.upload-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.file-input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+
+.upload-btn {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.upload-btn:hover {
+  background: #45a049;
+}
+
+/* Message */
+.message {
+  color: #444;
+  font-style: italic;
+}
+
+/* Divider */
+.divider {
+  margin: 20px 0;
+}
+
+/* Files List */
+.file-list {
+  list-style: none;
+  padding: 0;
+}
+
+.file-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fafafa;
+  align-items: center;
+}
+
+.file-item:hover {
+  background: #f0f0f0;
+}
+
+.file-name {
+  font-weight: bold;
+}
+
+.file-size {
+  margin-left: 6px;
+  color: #777;
+}
+
+/* Download Button */
+.download-btn {
+  background: #2196f3;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.download-btn:hover {
+  background: #0b7dda;
+}
+
+/* Empty State */
+.empty {
+  color: #888;
+  font-style: italic;
+}
